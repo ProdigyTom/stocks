@@ -33,9 +33,19 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# app spec (contains API keys and secrets)
+app.md
+
+# databases
+prisma/*.db
+prisma/*.db-shm
+prisma/*.db-wal
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
